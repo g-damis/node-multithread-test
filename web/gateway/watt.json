@@ -1,0 +1,8 @@
+{
+  "$schema": "https://schemas.platformatic.dev/@platformatic/gateway/3.37.0.json",
+  "watch": true,
+  "gateway": {
+    "applications": [],
+    "refreshTimeout": 1000
+  }
+}
